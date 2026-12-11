@@ -29,7 +29,7 @@ Vestibulum mattis ullamcorper velit sed ullamcorper morbi tincidunt. Sed viverra
 
 ```dart
 void main() {
-  print("Hello World!")
+  print("Hello World!");
 }
 ```
 
@@ -41,4 +41,4 @@ Egestas sed tempus urna et pharetra pharetra. Donec massa sapien faucibus et mol
 
 ###### Header 6: Footnotes
 
-[^1]: Robert Bringhurst, *The Elements of Typographic Style*(Point Roberts, Wash. ; Vancouver: Hartley & Marks, 2004), 39
+[^1]: Robert Bringhurst, *The Elements of Typographic Style* (Point Roberts, Wash.; Vancouver: Hartley & Marks, 2004), 39
